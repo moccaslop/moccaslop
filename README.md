@@ -1,6 +1,5 @@
 hi im mendel i am a person human i like to play pony town i like to draw and play i love my friends
-my fav things are littlest pet shop and benrey and iced coffe and sheeps
-i also like to play isaac and touhou
+my fandoms are hlvrai, half life, portal, tf2, the binding of isaac and touhou mostly
 
 i might not interact/be extremely shy specially if you are in the same fandoms as me or a double because i am horribly autistic sorry. but i love c+h i am ok wit that
 
